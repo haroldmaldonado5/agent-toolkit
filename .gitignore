@@ -1,0 +1,20 @@
+# Credenciales y archivos sensibles
+Google/
+*.json
+.env
+.env.*
+secrets/
+credentials/
+*credentials*
+*secret*
+*token*
+
+# Bases de datos
+*.db
+*.sqlite
+
+# Node modules
+node_modules/
+
+# Logs
+*.log
